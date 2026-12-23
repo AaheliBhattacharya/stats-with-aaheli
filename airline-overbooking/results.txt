@@ -1,0 +1,35 @@
+
+STATS WITH AAHELI
+AIRLINE OVERBOOKING SIMULATION
+================================
+
+MODEL PARAMETERS
+
+Available seats: 180
+Tickets sold: 185
+Probability of showing up: 0.95
+Number of simulated flights: 10,000
+
+THEORETICAL RESULTS
+
+Expected passengers: 175.75
+Theoretical probability of overbooking: 0.04325728
+Theoretical probability (%): 4.325728%
+
+SIMULATION RESULTS
+
+Number of overbooked flights: 439
+Total simulated flights: 10,000
+Simulated probability: 0.0439
+Simulated probability (%): 4.39%
+
+CONCLUSION
+
+The theoretical probability of overbooking is approximately
+4.33%, while the simulated probability is 4.39%.
+
+The simulation result is close to the theoretical result.
+
+This demonstrates how the Binomial Distribution can be
+used to model passenger arrivals and estimate the risk
+of airline overbooking.
